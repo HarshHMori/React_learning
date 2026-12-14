@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica Neue', sans-serif;
+}
+html,
+body {
+    margin: 0;
+  min-height: 100vh;
+  display: flex;
+  place-items: center;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  /* Soft warm cream, peach, and rose mesh gradient—zero blue */
+  background: 
+    radial-gradient(at 15% 15%, #fde68a 0px, transparent 50%),
+    radial-gradient(at 85% 20%, #fbcfe8 0px, transparent 50%),
+    
+    #faf8f5;
+}
+
+.parent{
+    width: 340px;
+  padding: 40px 32px;
+  text-align: center;
+  border-radius: 24px;
+  
+  /* Light Glass Surface */
+  background: rgba(255, 220, 220, 0.521);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  
+  /* Realistic Light-Catching Borders */
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.95);
+  border-left: 1.5px solid rgba(255, 255, 255, 0.95);
+  
+  /* Soft Warm Ambient Shadow */
+  box-shadow: 
+    0 20px 40px rgba(120, 90, 70, 0.08),
+    inset 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+.btns{
+   display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center
+}
+
+.parent h1 {
+  margin: 0 0 28px 0;
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: #1c1917; /* Deep warm charcoal */
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.btns button{
+     padding: 12px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #292524;
+  text-transform: capitalize;
+  cursor: pointer;
+  border-radius: 14px;
+  
+  /* Slightly brighter glass than the card so buttons pop */
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  
+  /* Crisp White Edge */
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 12px rgba(120, 90, 70, 0.06);
+  
+  transition: transform 0.1s ease, background 0.2s ease, box-shadow 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btns button:last-child {
+  flex-basis: 100%;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.btns button:hover {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 6px 16px rgba(120, 90, 70, 0.1);
+}
+
+.btns button:active {
+  transform: scale(0.95);
+  background: rgba(255, 255, 255, 0.5);
+  box-shadow: inset 0 2px 6px rgba(120, 90, 70, 0.12);
+}
+

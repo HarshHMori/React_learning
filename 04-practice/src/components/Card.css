@@ -1,0 +1,94 @@
+.card-frame{
+    width: 310px;
+    padding: 10px;
+    border-radius: 36px;
+    background: #242424;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+.card-inner{
+    position: relative;
+    height: 470px;
+    border-radius: 28px;
+    overflow: hidden;
+}
+
+.card-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-blur-layer{
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 55%;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.3) 55%, transparent);
+    mask-image: linear-gradient(to top, black 55%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to top, black 55%, transparent 100%);
+}
+
+.card-content{
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 24px;
+}
+
+.card-title-row{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-title-row h2{
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.card-bio{
+    margin: 6px 0 0;
+    font-size: 14.5px;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.card-footer{
+    margin-top: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-stats{
+    display: flex;
+    font-size: 14px;
+    font-weight: 500;
+    gap: 16px;
+}
+
+.card-stats span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #ffffff;
+}
+
+.follow-btn{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    border-radius: 9999px;
+    border: none;
+    background: #ffffff;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}

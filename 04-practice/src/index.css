@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%; 
+}
+
+.parent{
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  background: #1b1b1b;
+  flex-wrap: wrap;
+  justify-content:space-evenly;
+}
